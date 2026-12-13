@@ -1,0 +1,53 @@
+BookPulse Software — Proprietary & Confidential License
+Copyright (c) 2026 BookPulse · @k1lst1x. All Rights Reserved.
+
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+All right, title, and interest in and to the Software—including all source code,
+compiled/object code, user interface designs, system architectures, algorithms,
+data schemas, documentation, trade secrets, and derivative works (collectively,
+the "Software")—are and remain the exclusive proprietary intellectual property
+of the Copyright Holder (and any operating company or legal entity to which the
+Copyright Holder assigns these rights).
+
+2. RESERVATION OF RIGHTS; NO IMPLIED LICENSE
+Except as expressly provided in a separate written agreement executed by the
+Copyright Holder (such as a commercial license, employment/contributor IP
+assignment agreement, or NDA/evaluation agreement), NO license or right—express,
+implied, by estoppel, or otherwise—is granted under any copyright, patent,
+trademark, or trade secret right to copy, clone, fork for reuse, modify,
+reverse-engineer, decompile, disassemble, publish, distribute, sell, rent,
+lease, transfer, sublicense, host, or operate the Software (in whole or in part)
+for any commercial or production purpose.
+
+3. CONFIDENTIALITY & EVALUATION-ONLY ACCESS
+Where the Software or a compiled preview build is made available for private
+demonstration or evaluation, such access is strictly limited to non-commercial,
+read-only evaluation. Viewing or testing a preview confers no ownership,
+co-authorship, implied partnership, license, or deployment rights.
+
+4. THIRD-PARTY OPEN SOURCE SOFTWARE
+Third-party open-source dependencies used or bundled in build artifacts remain
+governed by their respective permissive licenses (such as MIT, Apache-2.0, ISC,
+and BSD-3-Clause). Nothing in this License limits rights under those permissive
+third-party licenses, and no copyleft obligations attach to the proprietary
+BookPulse Software.
+
+5. REMEDIES & ENFORCEMENT
+Unauthorized copying, disclosure, distribution, or commercial exploitation of
+the Software constitutes infringement and misappropriation of proprietary
+intellectual property. The Copyright Holder reserves all legal and equitable
+remedies, including immediate access revocation, takedown requests (including
+DMCA), injunctive relief, and damages under applicable law.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT. IN NO EVENT SHALL
+THE COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING FROM THE SOFTWARE OR ITS USE.
+
+7. LICENSING & LEGAL INQUIRIES
+For commercial licensing, enterprise access, or written permissions, contact
+the Copyright Holder directly via the official repository owner channel
+(GitHub: @k1lst1x).
