@@ -16,7 +16,3 @@ Unified workspace for Amazon book and media sellers combining real-time sourcing
 ## Live Integrations Ready
 
 Built with plug-and-play support for **Amazon SP-API (LWA OAuth 2.0)** catalog, pricing, fees, restrictions, and listing feeds as well as historical market-data APIs.
-
-## License
-
-Proprietary software — **All Rights Reserved**. See [`LICENSE`](./LICENSE) for full terms.
